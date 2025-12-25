@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Aspire Connect offers complete Point-of-Sale (POS) systems, business automation, and digital marketing services for South African SMEs. No annual fees.">
+    <title>Aspire Connect | POS Systems & Business Solutions</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Animation Utility Classes (replacing Framer Motion) */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .fade-in {
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .fade-in.active {
+            opacity: 1;
+        }
+
+        /* Smooth Scroll behavior is set in CSS, but offset logic requires JS */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Mobile specific fixes */
+        .mobile-menu {
+            display: none;
+            /* JS will toggle */
+            flex-direction: column;
+            width: 100%;
+            background: white;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            height: 0;
+            transition: height 0.3s ease-out;
+        }
+
+        .mobile-menu.open {
+            display: flex;
+            height: auto;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#hero" class="logo">
+                <img src="./assets/logo.png" alt="Aspire Connect" style="height: 100px; width: auto;">
+            </a>
+
+            <div class="nav-links">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#deals" class="nav-link">POS Deals</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="tel:+27679734932" class="phone-btn">
+                    <i data-lucide="phone" width="18"></i>
+                    <span>067 973 4932</span>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i data-lucide="menu" width="28"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#hero" class="mobile-nav-link">Home</a>
+            <a href="#deals" class="mobile-nav-link">POS Deals</a>
+            <a href="#features" class="mobile-nav-link">Features</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <a href="tel:+27679734932" class="mobile-nav-link text-orange" style="color: var(--primary-orange);">Call:
+                067 973 4932</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-wrapper" id="hero">
+        <section class="hero-main container">
+            <div class="hero-grid">
+                <!-- Left Column -->
+                <div class="hero-content-left reveal">
+                    <h1 class="hero-headline">
+                        A Smarter Point of Sale for Modern Businesses
+                    </h1>
+
+                    <p class="hero-subheadline">
+                        Sell faster, manage inventory, and track performance with a powerful all-in-one POS platform.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn-demo pointer" style="text-decoration:none;">
+                            Request a Demo <i data-lucide="arrow-right" width="18"></i>
+                        </a>
+                        <a href="#features" class="btn-outline-ghost pointer" style="text-decoration:none;">
+                            View Features
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="hero-image-wrapper reveal">
+                    <div class="glow-effect"></div>
+                    <!-- Using the latest asset -->
+                    <img src="./assets/hero-pos-new.png" alt="Modern POS System" class="hero-pos-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Strip -->
+        <div class="trust-strip">
+            <div class="container">
+                <div class="trust-content">
+                    <div class="trust-item reveal">
+                        <div class="trust-icon-box"><i data-lucide="smartphone" size="20"></i></div>
+                        <span>Retail-Ready</span>
+                    </div>
+                    <div class="trust-divider hidden-mobile"></div>
+
+                    <div class="trust-item reveal">
+                        <div class="trust-icon-box"><i data-lucide="wifi" size="20"></i></div>
+                        <span>Offline-Ready</span>
+                    </div>
+                    <div class="trust-divider hidden-mobile"></div>
+
+                    <div class="trust-item reveal">
+                        <div class="trust-icon-box"><i data-lucide="cloud" size="20"></i></div>
+                        <span>Cloud Powered</span>
+                    </div>
+                    <div class="trust-divider hidden-mobile"></div>
+
+                    <div class="trust-item reveal">
+                        <div class="trust-icon-box"><i data-lucide="zap" size="20"></i></div>
+                        <span>99.9% Uptime</span>
+                    </div>
+                    <div class="trust-divider hidden-mobile"></div>
+
+                    <div class="trust-item reveal">
+                        <div class="trust-icon-box"><i data-lucide="lock" size="20"></i></div>
+                        <span>Secure Transactions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Deals Section -->
+    <section id="deals" class="deals-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">The <span
+                        style="font-family: var(--font-heading); font-style: italic; font-weight: 900;">Wild Sale</span>
+                </h2>
+                <p class="section-subtitle">Premium Hardware Bundles at Unbeatable Prices</p>
+            </div>
+
+            <div class="grid-3">
+                <!-- Deal 1 -->
+                <div class="deal-card reveal">
+                    <div class="card-header">
+                        <h3 class="card-title">Desktop Starter</h3>
+                        <div class="card-price">R6,500</div>
+                    </div>
+                    <div class="card-body">
+                        <ul class="spec-list">
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>HP All
+                                    in One Non-Touch Desktop</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>Windows
+                                    10</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>4GB
+                                    RAM</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>120GB
+                                    SSD</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>All New
+                                    Peripherals</span></li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#contact" class="btn btn-primary btn-full">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- Deal 2 -->
+                <div class="deal-card reveal">
+                    <div class="card-header">
+                        <h3 class="card-title">Refurbished Pro</h3>
+                        <div class="card-price">R8,500</div>
+                    </div>
+                    <div class="card-body">
+                        <ul class="spec-list">
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>HP PR7
+                                    800 All-in-One Touch (Refurbished)</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>Windows
+                                    10</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>4GB
+                                    RAM</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>120GB
+                                    SSD</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>All New
+                                    Peripherals</span></li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#contact" class="btn btn-primary btn-full">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- Deal 3 -->
+                <div class="deal-card premium reveal">
+                    <div class="badge">Best Deal</div>
+                    <div class="card-header">
+                        <h3 class="card-title">All New System</h3>
+                        <div class="card-price">R12,000</div>
+                    </div>
+                    <div class="card-body">
+                        <ul class="spec-list">
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>Brand
+                                    New Full Touch Screen</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>4GB
+                                    RAM</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>120GB
+                                    SSD</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>Windows
+                                    10</span></li>
+                            <li class="spec-item"><i data-lucide="check" size="18" class="spec-icon"></i> <span>All New
+                                    Peripherals</span></li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#contact" class="btn btn-primary btn-full">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-footer-text">
+                <p>* All packages include Free Support, Tutorial Videos, and Operations Manual.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Software <span class="text-blue">Power</span></h2>
+                <p class="section-subtitle">Engineered for Growth, Designed for Simplicity.</p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrapper"><i data-lucide="package" size="32"></i></div>
+                    <h3 class="feature-title">Real-Time Inventory</h3>
+                    <p class="feature-desc">Track stock instantly and never run out of best-sellers.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrapper"><i data-lucide="users" size="32"></i></div>
+                    <h3 class="feature-title">Employee Management</h3>
+                    <p class="feature-desc">Monitor shifts, performance, and permissions with ease.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrapper"><i data-lucide="bar-chart-2" size="32"></i></div>
+                    <h3 class="feature-title">Powerful Reporting</h3>
+                    <p class="feature-desc">Visualize your sales data to make informed business decisions.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrapper"><i data-lucide="heart-handshake" size="32"></i></div>
+                    <h3 class="feature-title">CRM</h3>
+                    <p class="feature-desc">Manage supplier and customer relationships effectively.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrapper"><i data-lucide="utensils" size="32"></i></div>
+                    <h3 class="feature-title">Table Ordering</h3>
+                    <p class="feature-desc">Specialized features optimized for the hospitality industry.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrapper"><i data-lucide="wifi-off" size="32"></i></div>
+                    <h3 class="feature-title">Offline Mode</h3>
+                    <p class="feature-desc">Keep trading smoothly even when the internet goes down.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title" style="color: white;">Beyond <span class="text-blue">Hardware</span></h2>
+                <p class="section-subtitle" style="color: #aaa;">Comprehensive Digital Solutions for Modern Businesses.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon"><i data-lucide="monitor" size="48"></i></div>
+                    <h3 class="service-title">4.1 Point-of-Sale Systems</h3>
+                    <p class="service-desc">Aspire Connect specializes in state-of-the-art point-of-sale (POS) systems
+                        designed to streamline transactions and enhance customer experiences. Their POS solutions are
+                        adaptable to various industries, ensuring seamless operations for businesses of all sizes.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i data-lucide="cpu" size="48"></i></div>
+                    <h3 class="service-title">4.2 Business Automation</h3>
+                    <p class="service-desc">Efficiency is the cornerstone of success, and Aspire Connect recognizes this
+                        fact. They offer cutting-edge business automation solutions that optimize workflows, reduce
+                        manual tasks, and boost overall productivity.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i data-lucide="monitor" size="48"></i></div>
+                    <h3 class="service-title">4.3 Web Design</h3>
+                    <p class="service-desc">In today's digital age, a compelling online presence is non-negotiable.
+                        Aspire Connect's web design services are tailored to create visually stunning, user-friendly
+                        websites that leave a lasting impression on visitors.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i data-lucide="trending-up" size="48"></i></div>
+                    <h3 class="service-title">4.4 Marketing Solutions</h3>
+                    <p class="service-desc">Marketing is the bridge between businesses and their target audience. Aspire
+                        Connect employs data-driven marketing strategies to help clients reach their audience
+                        effectively, driving brand awareness and customer engagement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <!-- Intro -->
+            <div class="about-intro-grid reveal">
+                <div class="intro-text">
+                    <div class="section-header" style="text-align: left; margin-bottom: 20px;">
+                        <h2 class="section-title">About <span class="text-orange">Aspire Connect</span></h2>
+                    </div>
+                    <h3>Innovation & Excellence</h3>
+                    <p>
+                        Aspire Connect, a subsidiary of Aspire Inc., emerges as a beacon of innovation and excellence in
+                        the business solutions arena. With a rich history of over six years, this company has
+                        consistently demonstrated its prowess in delivering cutting-edge services to businesses across
+                        various industries.
+                    </p>
+                    <p>
+                        With over six years of industry experience, Aspire Connect has gained valuable insights into the
+                        ever-changing landscape of business technology. This experience translates into expertise,
+                        ensuring that clients receive the best solutions available.
+                    </p>
+                </div>
+                <div class="intro-image-wrapper">
+                    <img src="./assets/showcase-handheld.jpg" alt="Innovation in Action" class="intro-image"
+                        style="min-height: 300px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- Vision Mission Values -->
+            <div class="vmv-grid reveal">
+                <div class="vmv-card vision">
+                    <div class="vmv-title"><i data-lucide="target" size="28"></i> <span
+                            style="margin-left:8px;">Vision</span></div>
+                    <p>To be a trusted partner in business success, fostering innovation and excellence at every step.
+                    </p>
+                </div>
+
+                <div class="vmv-card mission">
+                    <div class="vmv-title"><i data-lucide="compass" size="28"></i> <span
+                            style="margin-left:8px;">Mission</span></div>
+                    <p>To provide tailored, results-driven solutions that help businesses achieve sustainable growth.
+                    </p>
+                </div>
+
+                <div class="vmv-card values">
+                    <div class="vmv-title"><i data-lucide="heart" size="28"></i> <span
+                            style="margin-left:8px;">Values</span></div>
+                    <ul class="vmv-list">
+                        <li><strong>Integrity:</strong> We uphold the highest ethical standards in all our interactions.
+                        </li>
+                        <li><strong>Customer-Centricity:</strong> Our clients' success is our top priority, and we
+                            tailor solutions to their unique needs.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Pillars -->
+            <div class="pillars-grid reveal">
+                <div class="pillar-item">
+                    <div class="pillar-icon"><i data-lucide="award" size="32"></i></div>
+                    <h4 class="pillar-title">Commitment to Excellence</h4>
+                    <p style="font-size:0.9rem; color:#666;">Excellence is not a one-time achievement; it's a continuous
+                        commitment. Aspire Connect's dedication is evident in the quality of its services and team
+                        proficiency.</p>
+                </div>
+                <div class="pillar-item">
+                    <div class="pillar-icon"><i data-lucide="zap" size="32"></i></div>
+                    <h4 class="pillar-title">Innovation at Its Core</h4>
+                    <p style="font-size:0.9rem; color:#666;">Innovation is the driving force behind our success. We
+                        consistently explore new technologies to provide clients with cutting-edge solutions.</p>
+                </div>
+                <div class="pillar-item">
+                    <div class="pillar-icon"><i data-lucide="users" size="32"></i></div>
+                    <h4 class="pillar-title">Client-Centric Approach</h4>
+                    <p style="font-size:0.9rem; color:#666;">Every solution is tailored to the unique needs and goals of
+                        each client, ensuring maximum value and a competitive edge.</p>
+                </div>
+            </div>
+
+            <!-- Journey -->
+            <div class="journey-section reveal">
+                <div class="journey-content">
+                    <h3>The Journey</h3>
+                    <p>
+                        The journey of Aspire Connect began when Aspire Inc. recognized the growing need for
+                        comprehensive business solutions in an increasingly competitive market. In response to this
+                        demand, Aspire Connect was founded with a clear mission: to empower small businesses with the
+                        tools and strategies needed to thrive in the digital age.
+                    </p>
+                </div>
+                <div class="journey-viz">
+                    <img src="./assets/showcase-counter.jpg" alt="Retail Success" class="journey-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-12 reveal">What Our Clients <span class="text-blue">Say</span></h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card reveal">
+                    <p class="testimonial-quote">"The system changed my business completely. I can track every sale and
+                        inventory item in real-time."</p>
+                    <p class="testimonial-author">- Karabo</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <p class="testimonial-quote">"Best support ever! The team at Aspire Connect is always there when I
+                        need them. Highly recommended."</p>
+                    <p class="testimonial-author">- Omphile</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <p class="testimonial-quote">"I highly recommend their POS solutions. It's efficient, easy to use,
+                        and the hardware is top-notch."</p>
+                    <p class="testimonial-author">- Pinor</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <p class="testimonial-quote">"Efficient and reliable service. Since installing the system, our
+                        queues are faster and customers are happier."</p>
+                    <p class="testimonial-author">- Pierre</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="contact-section">
+        <div class="container reveal">
+            <div class="section-header">
+                <h2 class="section-title text-white" style="color: white;">Get In <span class="text-orange">Touch</span>
+                </h2>
+                <p class="text-gray" style="color: #999;">Ready to modernize your business? Let's talk.</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="mail" size="24"></i></div>
+                        <div>
+                            <span class="contact-label">Email Us</span>
+                            <a href="mailto:leonard@aspireinc.co.za" class="contact-value">leonard@aspireinc.co.za</a>
+                            <a href="mailto:hello@aspireinc.co.za" class="contact-value">hello@aspireinc.co.za</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="phone" size="24"></i></div>
+                        <div>
+                            <span class="contact-label">Call Us</span>
+                            <a href="tel:+27679734932" class="contact-value">(+27) 67 973 4932</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="map-pin" size="24"></i></div>
+                        <div>
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Cape Town, South Africa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 1.5rem; font-size: 1.5rem; font-weight: bold;">Send a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-control" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Company</label>
+                            <input type="text" class="form-control" placeholder="Business Name">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone</label>
+                            <input type="tel" class="form-control" placeholder="Contact Number">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Email Address">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Which System interests you?</label>
+                            <select class="form-control">
+                                <option>Select an option...</option>
+                                <option>Desktop Starter Bundle</option>
+                                <option>Refurbished Pro Bundle</option>
+                                <option>All New System Bundle</option>
+                                <option>Software Only</option>
+                                <option>Web Design / Marketing</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Request Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="site-footer">
+            <div class="container">
+                <p>&copy; 2025 Aspire Connect. All Rights Reserved. A subsidiary of Aspire Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/27679734932" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp">
+        <i data-lucide="message-circle" class="whatsapp-float-icon" size="32" color="white" fill="white"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuToggle.addEventListener('click', () => {
+            const isOpen = mobileMenu.classList.contains('open');
+            if (isOpen) {
+                mobileMenu.classList.remove('open');
+                menuToggle.innerHTML = '<i data-lucide="menu" width="28"></i>';
+            } else {
+                mobileMenu.classList.add('open');
+                menuToggle.innerHTML = '<i data-lucide="x" width="28"></i>';
+            }
+            lucide.createIcons();
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('open');
+                menuToggle.innerHTML = '<i data-lucide="menu" width="28"></i>';
+                lucide.createIcons();
+            });
+        });
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealOnScroll = () => {
+            const windowHeight = window.innerHeight;
+            const elementVisible = 150;
+
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        // Trigger once on load
+        revealOnScroll();
+
+    </script>
+</body>
+
+</html>
